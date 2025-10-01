@@ -1,0 +1,6 @@
+# Launch the Callback Queue App
+Write-Host "🚀 Starting Callback Queue App..."
+Set-Location "$PSScriptRoot"
+Start-Process cmd -ArgumentList "/k cd /d `"$PSScriptRoot`" && npm run dev"
+Start-Sleep -Seconds 10
+Start-Process "http://localhost:3000"

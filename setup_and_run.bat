@@ -1,0 +1,13 @@
+@echo off
+echo 🚀 Setting up Callback Queue App...
+cd /d %~dp0
+npm install
+echo ✅ Dependencies installed.
+echo 🚀 Launching development server in a new window...
+start "" cmd /k "npm run dev"
+echo 🕓 Waiting 15 seconds for the server to start...
+timeout /t 15 >nul
+echo 🌐 Opening app in browser...
+powershell -Command "Start-Process 'http://localhost:3000'"
+exit
+
